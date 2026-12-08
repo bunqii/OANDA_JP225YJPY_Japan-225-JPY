@@ -6,7 +6,7 @@
   "chunk_end": "2029-12-31",
   "parquet_file": "OANDA_JP225YJPY_Japan-225-JPY_D_2020-01-01_to_2029-12-31.parquet",
   "data_file": "OANDA_JP225YJPY_Japan-225-JPY_D_2020-01-01_to_2029-12-31.parquet",
-  "row_count": 1798,
+  "row_count": 1799,
   "first_candle": {
     "time": 1577916000,
     "Time": "2020-01-01T22:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 1480
   },
   "last_candle": {
-    "time": 1796335200,
-    "Time": "2026-12-03T22:00:00.000000000Z",
-    "open": 61810.6,
-    "high": 62155.6,
-    "low": 59753.1,
-    "close": 60070.6,
-    "volume": 319500
+    "time": 1796594400,
+    "Time": "2026-12-06T22:00:00.000000000Z",
+    "open": 60253.1,
+    "high": 60765.6,
+    "low": 58915.6,
+    "close": 58983.1,
+    "volume": 276437
   },
   "csv_file": "OANDA_JP225YJPY_Japan-225-JPY_D_2020-01-01_to_2029-12-31.parquet",
-  "csv_row_count": 1798,
+  "csv_row_count": 1799,
   "csv_first_candle": {
     "time": 1577916000,
     "Time": "2020-01-01T22:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 1480
   },
   "csv_last_candle": {
-    "time": 1796335200,
-    "Time": "2026-12-03T22:00:00.000000000Z",
-    "open": 61810.6,
-    "high": 62155.6,
-    "low": 59753.1,
-    "close": 60070.6,
-    "volume": 319500
+    "time": 1796594400,
+    "Time": "2026-12-06T22:00:00.000000000Z",
+    "open": 60253.1,
+    "high": 60765.6,
+    "low": 58915.6,
+    "close": 58983.1,
+    "volume": 276437
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-05T08:08:25.000000000Z",
-  "generated_at": "2026-12-05T08:08:25.000000000Z",
+  "verified_at": "2026-12-08T13:26:00.000000000Z",
+  "generated_at": "2026-12-08T13:26:00.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-01T22:00:00Z",
-        "to": "2026-12-04T22:00:00Z",
+        "from": "2026-12-02T22:00:00Z",
+        "to": "2026-12-07T22:00:00Z",
         "code": 200,
         "msg": "OK"
       }
